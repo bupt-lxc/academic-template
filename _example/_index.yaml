@@ -1,0 +1,19 @@
+# ============================================================
+# {{DIRECTION}} — 论文索引
+# 每篇论文一条记录，PDF 统一存放在 ../../papers/ 目录
+# ============================================================
+
+direction: "{{DIRECTION}}"
+last_updated: {{DATE}}
+
+papers:
+  # - key: vaswani2017attention          # 唯一标识，用于 PDF 文件名
+  #   title: "Attention Is All You Need"
+  #   authors: "Vaswani et al."
+  #   year: 2017
+  #   venue: NeurIPS
+  #   pdf: papers/vaswani2017attention.pdf
+  #   status: 精读                       # 待读 | 泛读 | 精读
+  #   tags: [transformer, attention]
+  #   date_added: 2026-05-22
+  #   notes: papers/2026/05/2026-05-22-vaswani2017attention/

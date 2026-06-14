@@ -1,0 +1,9 @@
+[project]
+name = "academic"
+version = "0.1.0"
+description = "Academic research workspace — paper retrieval, literature review, idea tracking, and daily/weekly/monthly reporting"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.34.2",
+]

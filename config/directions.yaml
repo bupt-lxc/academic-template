@@ -1,0 +1,17 @@
+# ============================================================
+# 研究方向注册
+# 每个方向对应一个顶层文件夹，包含独立的论文笔记、综述、IDEA
+# ============================================================
+
+directions:
+  - name: skillmark
+    label: Agent Skill 数字水印
+    description: 面向 LLM Agent Skills 的多通道鲁棒水印版权保护框架
+
+  # - name: nlp
+  #   label: 自然语言处理
+  #   description: 大模型对齐与可解释性
+  #
+  # - name: systems
+  #   label: 分布式系统
+  #   description: 大规模训练基础设施

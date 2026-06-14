@@ -1,0 +1,45 @@
+# Project-level datasets (too large; download on each machine separately)
+datasets/
+shared/datasets/
+
+# Training artifacts
+logs/
+checkpoints/
+*.pth
+*.pt
+*.safetensors
+*.bin
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Model cache
+models/
+*.ckpt
+.cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Results (pull from server, don't commit raw data)
+results/figures/*.png
+results/tables/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Wandb / TensorBoard
+wandb/
+runs/
+*.events
